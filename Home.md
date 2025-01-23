@@ -303,7 +303,7 @@ Locate the __ClientActivation.sln__ solution file and double-click it to open th
 
 **Step 3: Verify the Babel Licensing Client Library**
 
-Ensure that the Babel Licensing client library is properly referenced in the project. For detailed guidance on setting up the local repository, refer to the section of the documentation.
+Ensure that the Babel Licensing client library is properly referenced in the project. For detailed guidance on setting up the local repository, refer to the Babel Licensing [Client Component](https://babelnet.gitbook.io/babel-licensing/getting-started/client-components) documentation.
 
 **Step 4: Build the Solution**
 

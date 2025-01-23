@@ -341,7 +341,7 @@ Each activated license consumes one instance of the available activations (refer
 
 1. Log in to your WordPress account using the credentials of the account that placed the order.
 2. Navigate to the **My Account** page.
-3. Under the **Licenses8* section, locate the **Sites** column.
+3. Under the **Licenses** section, locate the **Sites** column.
 
 This column displays the number of current activations (e.g., 1/1) where:
 The first number represents the maximum number of allowed activations for that license.

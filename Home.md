@@ -103,6 +103,8 @@ docker compose up -d
 ```
 You should have now Docker Container up and running.
 
+![image](https://github.com/user-attachments/assets/5cd637d0-b198-420a-8329-83034ad0f739)
+
 # Accessing WordPress and Babel Licensing Service
 
 Once the Docker containers are running, you can access the following web interfaces on your local machine. These interfaces allow you to explore the integration between WordPress and the Babel Licensing Service.
@@ -227,8 +229,11 @@ The “Licensed Product” is an example product already configured within this 
 You can access the "Licensed Product" by clicking on the "Products" menu item within the WordPress navigation menu.
 The corresponding Babel Licensing Product is accessible from the "Products" page, which is located under the "Licenses" section in the WordPress navigation menu.
 
-The link between the WordPress product and the Babel Licensing product is established using the Babel Licensing tab in the WordPress product configuration. This connection allows WordPress to send specific product information to the Babel Licensing Service whenever a new order is processed. 
+The link between the WordPress product and the Babel Licensing product is established using the Babel Licensing tab in the WordPress product configuration. 
 
+![image](https://github.com/user-attachments/assets/f0127587-3e98-4725-b5b9-a1fdd1bb489a)
+
+This connection allows WordPress to send specific product information to the Babel Licensing Service whenever a new order is processed. 
 As a result:
 
 1. **License Creation**: Upon completing an order, a license is automatically generated in the Babel Licensing system.

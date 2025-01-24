@@ -2,6 +2,8 @@
 
 The Babel Licensing Docker Demo is a set of files designed to showcase the capabilities of Babel Licensing Service when integrated with a WordPress site. This demo demonstrates how licenses can be managed through the Babel Licensing Web Interface in conjunction with a WordPress frontend for end customers. This guide provides detailed instructions on how to set up and use the Babel Licensing Docker Demo.
 
+![Babel-Licensing-Web](https://github.com/user-attachments/assets/b8868388-436d-4e2a-8a3c-ba542cd84879)
+
 # Demo Contents
 
 The Babel Licensing Docker Demo is available on GitHub and provides everything needed to set up and explore a pre-configured Docker environment. This setup includes a WordPress website integrated with the Babel Licensing Server, allowing you to see how the two work seamlessly together.

@@ -193,7 +193,7 @@ After saving the configuration ensure the email server credentials are correct b
 
 If the email server is configured correctly, you should receive the New License email in your inbox.
 
-> **NOTE:**: If you want to use a different email provider for sending emails, consider using a WordPress email plugin like . This plugin allows you to configure and send emails via third-party providers such as Gmail, Outlook, Amazon SES, or other SMTP servers.
+> **NOTE:** If you want to use a different email provider for sending emails, consider using a WordPress email plugin like . This plugin allows you to configure and send emails via third-party providers such as Gmail, Outlook, Amazon SES, or other SMTP servers.
 
 # Configuring Geolocation Service
 

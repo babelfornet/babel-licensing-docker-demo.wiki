@@ -75,7 +75,7 @@ We will refer to the folder containing the above files as _babel-licensing-docke
 
 To use this demo, ensure you have the following prerequisites, which are included with the purchase of a [Babel Licensing](https://www.babelfor.net/shop/#babel-licensing) edition.
 
-> **Note:** If you have not purchased a Babel Licensing edition, you can request the application files by contacting **sales@babelfor.net**.
+> **NOTE:** If you have not purchased a Babel Licensing edition, you can request the application files by contacting **sales@babelfor.net**.
 
 * A machine running *Windows* or *macOS*.
 
@@ -193,7 +193,34 @@ After saving the configuration ensure the email server credentials are correct b
 
 If the email server is configured correctly, you should receive the New License email in your inbox.
 
-> **NOTE**: If you want to use a different email provider for sending emails, consider using a WordPress email plugin like . This plugin allows you to configure and send emails via third-party providers such as Gmail, Outlook, Amazon SES, or other SMTP servers.
+> **NOTE:**: If you want to use a different email provider for sending emails, consider using a WordPress email plugin like . This plugin allows you to configure and send emails via third-party providers such as Gmail, Outlook, Amazon SES, or other SMTP servers.
+
+# Configuring Geolocation Service
+
+The geolocation service in Babel Licensing allows you to determine the geographical location of clients interacting with the Babel Licensing Service during license requests or validations. This feature is invaluable for enforcing regional access control, improving logging capabilities, and conducting analytics based on user locations.
+
+The **IpApi.is** service provides fast and reliable geolocation by mapping IP addresses to their corresponding geographic data. For more details about this service, visit [IpApi.is](https://ipapi.is).
+
+### Steps to Configure the IpApi.is Service in Babel Licensing
+
+To integrate and configure IpApi.is with the Babel Licensing Service, follow these steps:
+
+1. Enable the Geolocation Service:
+	•	In the application configuration, set the _GeolocationService_ property to IpApiIs. This informs Babel Licensing to utilize the IpApi.is service for geolocation.
+2. Configure the Service in _appsettings.json_:
+	•	Add an IpApiIs section to your application’s _appsettings.json_ file. This section will include the API key required to access the IpApi.is service.
+
+Below is an example configuration snippet:
+
+```
+"Application": {
+  ...
+  "GeolocationService": "IpApiIs"
+},
+"IpApiIs": {
+  "Key": "IPAPI.IS WEB API SERVICE LICENSE KEY"
+}
+```
 
 # WordPress Admin Interface
 
@@ -248,7 +275,7 @@ As a result:
 
 2. **License Delivery**: The license is sent directly to the end customer, ensuring efficient and automated license management.
 
-> Note that the price for Licensed Product is set to 0 to not having to configure the payment merchant in WordPress. You can configure any Payment merchant like _PayPal_ or _Stripe_ to handle the payments made in WordPress.
+> **NOTE:** The price for Licensed Product is set to 0 to not having to configure the payment merchant in WordPress. You can configure any Payment merchant like _PayPal_ or _Stripe_ to handle the payments made in WordPress.
 
 For more information on creating a Babel Licensing Product that can be linked with WooCommerce, please refer to the online documentation available at:
 

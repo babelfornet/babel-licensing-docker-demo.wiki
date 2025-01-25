@@ -26,7 +26,7 @@ The GitHub repository contains the necessary Docker and configuration files to s
 
 ### Application Files (Required to Run the Demo)
 
-While the Docker and configuration files are freely available on GitHub, the **Application Files** required to run the demo (e.g., Babel Licensing Server and WordPress plugin) must be obtained separately. These files can be accessed by either: purchasing one of the available , or by requesting a demo through sales@babelfor.net.
+While the Docker and configuration files are freely available on GitHub, the **Application Files** required to run the demo (e.g., Babel Licensing Server and WordPress plugin) must be obtained separately. These files can be accessed by either: purchasing one of the available [Babel Licensing](https://www.babelfor.net/shop/#babel-licensing) editions, or by requesting a demo through sales@babelfor.net.
 
 ## Application Files
 
@@ -34,15 +34,15 @@ The application files are essential components for running and integrating the B
 
 * _babel_service_net80_11.0.0.0.zip_ Contains Babel Licensing Service version 11 for .NET 8.
 
-* _Babel.Licensing.11.0.0.nupkg_ The NuGet package of Babel Licensing client library
-
 * _babel-licensing.zip_ The Babel Licensing WordPress Plugin.
 
-These files are available upon request by contacting sales@babelfor.net
+* (Optional) _Babel.Licensing.11.0.0.nupkg_ The NuGet package for the Babel Licensing client library, intended for reference in the test client application.
+
+These files are available upon request by contacting sales@babelfor.net.
 
 ## Docker Files
 
-* _docker-compose.yaml_ Docker Compose configuration file.
+* _compose.yaml_ Docker Compose configuration file.
 
 * _AspNet.dockerfile_ Dockerfile for Babel Licensing Service.
 
@@ -73,15 +73,18 @@ We will refer to the folder containing the above files as _babel-licensing-docke
 
 # Prerequisites
 
-To run the demo, ensure the following:
+To use this demo, ensure you have the following prerequisites, which are included with the purchase of a [Babel Licensing](https://www.babelfor.net/shop/#babel-licensing) edition.
+
+> **Note:** If you have not purchased a Babel Licensing edition, you can request the application files by contacting **sales@babelfor.net**.
 
 * A machine running *Windows* or *macOS*.
 
 * The latest version of *Docker* installed.
 
-* Application Files (contact sales@babelfor.net)
-
-* The Babel Licensing license file *babel.licenses*
+* Application Files
+    - babel_service_net80_11.0.0.0.zip
+    - babel-licensing.zip
+* License File (_babel.licenses_) or License Key (e.g. JXYIK-WIMAR-8HTOW-5ULM7)
 
 # Start Docker Container
 
@@ -89,13 +92,16 @@ Follow these steps to set up and run the demo.
 
 1. **Copy Application Files**
 
-Copy the Application File _babel_service_net80_11.0.0.0.zip_, _babel-licensing.zip_ and the license file _babel.licenses_ in the **Docker Demo** folder.
+Copy application files included license file _babel.licenses_ into **Docker Demo** folder. If you received the license key, configure it in the _appsettings.json_ file as shown below:
 
-2. **Extract Files**
+```
+  "Application": {
+    ...
+    "LicenseKey": "JXYIK-WIMAR-8HTOW-5ULM7",
+    ...
+```
 
-Extract the contents of babel_service_net80_11.0.0.0.zip into a directory named babel inside the Docker Demo folder.
-
-3. **Run Docker Compose**
+2. **Run Docker Compose**
 
 Open a command line shell (or PowerShell) and navigate to the folder Docker Demo
 

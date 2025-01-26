@@ -394,7 +394,7 @@ The second number represents the total activations currently in use.
 
 ### Viewing Activated Clients
 
-By refreshing the **My Account** page on your WordPress site, the **Licenses** section will display the list of activated clients under the **Activations** table. 
+The **Licenses** section will display the list of activated clients under the **Activations** table. 
 This table provides details such as:
 
 * **Client**: The device or machine where the license was activated.

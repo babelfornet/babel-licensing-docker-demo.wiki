@@ -377,7 +377,25 @@ By following these steps, you can ensure that the license activation process is 
 
 <img width="1157" alt="myaccount-activation" src="https://github.com/user-attachments/assets/aad49ba9-2895-4eb6-b25c-eff0697c5783" />
 
-Once the license is activated, the software is fully licensed, and subsequent runs will no longer require the activation process. Instead, the software will validate the existing license, and the license information can be retrieved and utilized client-side as needed.
+Once the license is activated, the software is fully licensed, and future uses will no longer require the activation process. The software will automatically validate the existing license, allowing license information to be retrieved and utilized on the client-side as needed.
+
+#### Viewing Activated Clients
+
+By refreshing the **My Account** page on your WordPress site, the **Licenses** section will display the list of activated clients under the **Activations** table. 
+This table provides details such as:
+
+* **Client**: The device or machine where the license was activated.
+* **Date**: The date of activation.
+* **Actions**: Options to manage the activation (e.g., deactivate).
+
+#### Deactivating a License
+
+If the user no longer requires the license on a specific client (e.g., a machine is being replaced or the license needs to be transferred), they can deactivate the license directly from the Activations table:
+
+1. Locate the client entry in the **Activations** table.
+2. Click the **Deactivate** button next to the client.
+
+Deactivating the license will free up a slot, allowing the license to be activated on another machine or device. This feature provides flexibility for managing licenses across multiple devices while maintaining control over activations.
 
 ### License Activation and Site Usage
 

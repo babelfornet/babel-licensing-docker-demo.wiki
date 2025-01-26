@@ -317,6 +317,8 @@ If your email is not already registered, the system will create a new account fo
 
 If the email settings in WordPress are configured correctly, you should receive two emails from the WordPress website after completing your purchase. The first email will confirm your order, while the second will include your license details, such as the license key generated during the purchase process.
 
+<img width="1113" alt="myaccount-licenses" src="https://github.com/user-attachments/assets/f4af56b7-e616-4831-9b76-9e142bcde419" />
+
 If you don’t receive these emails, you can easily access your license information from the My Account page. Simply click the user icon in the website’s main menu, then select Licenses from the left navigation bar to view the license associated with your order.
 
 # Testing License Activation Client
@@ -358,20 +360,22 @@ Enter the user key received via email when prompted by the application.
 For example:
 
 ```
-FC5CT-RIHTO-N41U2-E91PT
+TBINS-ISWRE-EBYXS-DFO4F
 ```
 
 The application will interact with the Babel Licensing system and validate the license key.
 
 ```
 Please enter your activation license key:
-FC5CT-RIHTO-N41U2-E91PT
+TBINS-ISWRE-EBYXS-DFO4F
 License activated.
 License licF82B60D4 valid.
 Do you want to deactivate the license? (y/n)
 ```
  
 By following these steps, you can ensure that the license activation process is functioning as expected and properly integrated with the Babel Licensing system.
+
+<img width="1157" alt="myaccount-activation" src="https://github.com/user-attachments/assets/aad49ba9-2895-4eb6-b25c-eff0697c5783" />
 
 Once the license is activated, the software is fully licensed, and subsequent runs will no longer require the activation process. Instead, the software will validate the existing license, and the license information can be retrieved and utilized client-side as needed.
 

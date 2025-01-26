@@ -375,9 +375,9 @@ Do you want to deactivate the license? (y/n)
  
 By following these steps, you can ensure that the license activation process is functioning as expected and properly integrated with the Babel Licensing system.
 
-<img width="1157" alt="myaccount-activation" src="https://github.com/user-attachments/assets/aad49ba9-2895-4eb6-b25c-eff0697c5783" />
-
 Once the license is activated, the software is fully licensed, and future uses will no longer require the activation process. The software will automatically validate the existing license, allowing license information to be retrieved and utilized on the client-side as needed.
+
+<img width="1157" alt="myaccount-activation" src="https://github.com/user-attachments/assets/aad49ba9-2895-4eb6-b25c-eff0697c5783" />
 
 #### Viewing Activated Clients
 

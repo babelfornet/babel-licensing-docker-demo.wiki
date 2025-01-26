@@ -319,7 +319,7 @@ If the email settings in WordPress are configured correctly, you should receive 
 
 <img width="1113" alt="myaccount-licenses" src="https://github.com/user-attachments/assets/f4af56b7-e616-4831-9b76-9e142bcde419" />
 
-If you don’t receive these emails, you can easily access your license information from the My Account page. Simply click the user icon in the website’s main menu, then select Licenses from the left navigation bar to view the license associated with your order.
+If you don’t receive these emails, you can easily access your license information from the **My Account** page. Simply click the user icon in the website’s main menu, then select Licenses from the left navigation bar to view the license associated with your order.
 
 # Testing License Activation Client
 
@@ -377,29 +377,10 @@ By following these steps, you can ensure that the license activation process is 
 
 Once the license is activated, the software is fully licensed, and future uses will no longer require the activation process. The software will automatically validate the existing license, allowing license information to be retrieved and utilized on the client-side as needed.
 
-<img width="1157" alt="myaccount-activation" src="https://github.com/user-attachments/assets/aad49ba9-2895-4eb6-b25c-eff0697c5783" />
+# License Activation and Site Usage
 
-#### Viewing Activated Clients
-
-By refreshing the **My Account** page on your WordPress site, the **Licenses** section will display the list of activated clients under the **Activations** table. 
-This table provides details such as:
-
-* **Client**: The device or machine where the license was activated.
-* **Date**: The date of activation.
-* **Actions**: Options to manage the activation (e.g., deactivate).
-
-#### Deactivating a License
-
-If the user no longer requires the license on a specific client (e.g., a machine is being replaced or the license needs to be transferred), they can deactivate the license directly from the Activations table:
-
-1. Locate the client entry in the **Activations** table.
-2. Click the **Deactivate** button next to the client.
-
-Deactivating the license will free up a slot, allowing the license to be activated on another machine or device. This feature provides flexibility for managing licenses across multiple devices while maintaining control over activations.
-
-### License Activation and Site Usage
-
-Each activated license consumes one instance of the available activations (referred to as “sites”) defined for the license in the Babel Licensing Service. You can monitor the number of activations for each license as follows:
+Each activated license consumes one instance of the available activations (referred to as “sites”) defined for the license in the Babel Licensing Service. 
+You can monitor the number of activations for each license as follows:
 
 1. Log in to your WordPress account using the credentials of the account that placed the order.
 2. Navigate to the **My Account** page.
@@ -409,8 +390,23 @@ This column displays the number of current activations (e.g., 1/1) where:
 The first number represents the maximum number of allowed activations for that license.
 The second number represents the total activations currently in use.
 
+<img width="1157" alt="myaccount-activation" src="https://github.com/user-attachments/assets/aad49ba9-2895-4eb6-b25c-eff0697c5783" />
+
+### Viewing Activated Clients
+
+By refreshing the **My Account** page on your WordPress site, the **Licenses** section will display the list of activated clients under the **Activations** table. 
+This table provides details such as:
+
+* **Client**: The device or machine where the license was activated.
+* **Date**: The date of activation.
+* **Actions**: Options to manage the activation (e.g., deactivate).
+
 ### Deactivating a License
 
-If the client wishes to move the software to a new machine or free up a slot, they can deactivate the license on the existing machine. This process releases the activation slot, allowing the license to be used on a new device. After deactivation, the software can be reactivated on the new machine using the same license key.
+If the user no longer requires the license on a specific client (e.g., a machine is being replaced or the license needs to be transferred), they can deactivate the license directly from the Activations table:
 
-This flexibility ensures that the licensing system accommodates clients’ needs while maintaining control over license usage.
+1. Locate the client entry in the **Activations** table.
+2. Click the **Deactivate** button next to the client.
+
+Deactivating the license will free up a slot, allowing the license to be activated on another machine or device. 
+This feature provides flexibility for managing licenses across multiple devices while maintaining control over activations.

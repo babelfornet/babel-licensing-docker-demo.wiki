@@ -266,7 +266,7 @@ The corresponding Babel Licensing Product is accessible from the "Products" page
 
 The link between the WordPress product and the Babel Licensing product is established using the Babel Licensing tab in the WordPress product configuration. 
 
-![image](https://github.com/user-attachments/assets/f0127587-3e98-4725-b5b9-a1fdd1bb489a)
+![image](https://github.com/user-attachments/assets/adbcd74c-3273-4fbc-82a6-7dba0adb675c)
 
 This connection allows WordPress to send specific product information to the Babel Licensing Service whenever a new order is processed. 
 As a result:

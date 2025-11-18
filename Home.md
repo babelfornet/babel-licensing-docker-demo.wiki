@@ -32,11 +32,11 @@ While the Docker and configuration files are freely available on GitHub, the **A
 
 The application files are essential components for running and integrating the Babel Licensing Service with your applications or WordPress environment. Below is a detailed list of the files and their purposes:
 
-* _babel_service_net80_11.0.0.0.zip_ Contains Babel Licensing Service version 11 for .NET 8.
+* _babel_service_net90_11.5.0.0.zip_ Contains Babel Licensing Service version 11.5 for .NET 9.
 
 * _babel-licensing.zip_ The Babel Licensing WordPress Plugin.
 
-* (Optional) _Babel.Licensing.11.0.0.nupkg_ The NuGet package for the Babel Licensing client library, intended for reference in the test client application.
+* (Optional) _Babel.Licensing.11.5.0.nupkg_ The NuGet package for the Babel Licensing client library, intended for reference in the test client application.
 
 These files are available upon request by contacting sales@babelfor.net.
 
@@ -82,8 +82,9 @@ To use this demo, ensure you have the following prerequisites, which are include
 * The latest version of *Docker* installed.
 
 * Application Files
-    - babel_service_net80_11.0.0.0.zip
+    - babel_service_datacenter_net90_11.5.0.0.zip
     - babel-licensing.zip
+    - Babel.Licensing.11.5.0.nupkg
 * License File (_babel.licenses_) or License Key (e.g. JXYIK-WIMAR-8HTOW-5ULM7)
 
 # Start Docker Container
